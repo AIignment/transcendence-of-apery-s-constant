@@ -4,7 +4,7 @@ type: step
 program: "transcendence-of-apery-s-constant"
 title: "Map barriers, subcases & attack frontier for Transcendence of Apery's Constant"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/transcendence-of-apery-s-constant/#step-pm-165-
 tags:
   - agihome/step
   - agihome/program/transcendence-of-apery-s-constant
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Transcendence of Apery's Constant
 
-Program: [[programs/transcendence-of-apery-s-constant/index|Transcendence of Apery's Constant]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/transcendence-of-apery-s-constant/index|Transcendence of Apery's Constant]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
